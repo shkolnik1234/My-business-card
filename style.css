@@ -117,3 +117,7 @@ footer {
     justify-content: center;
     color: white;
 }
+
+.about {
+    background: linear-gradient(45deg, lightblue, springgreen);
+}
