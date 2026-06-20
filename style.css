@@ -9,6 +9,7 @@ header {
     height: 100vh;
     background: url('https://i.pinimg.com/originals/30/e7/cb/30e7cb6ab85a69c8e57e9e591e73b776.jpg');
     background-size: cover;
+    box-shadow: inset 0 0 0 1000px rgba(255, 255, 255, 0.247);
     display: flex;
 }
 
